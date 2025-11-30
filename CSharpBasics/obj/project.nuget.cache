@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "i7U1XBvlRFg=",
+  "success": true,
+  "projectFilePath": "C:\\Krishnam Madduri\\WorkSpace\\krishnamcsharp\\CSharpBasics\\CSharpBasics.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\srinu\\.nuget\\packages\\selenium.webdriver\\4.38.0\\selenium.webdriver.4.38.0.nupkg.sha512"
+  ],
+  "logs": []
+}
